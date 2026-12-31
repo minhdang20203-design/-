@@ -1,6 +1,6 @@
 # 進化方程式 · Evolution Formula
 
-A 3D racing web app where cars teach themselves to drive. Draw a track with your finger, watch 40 cars learn it generation by generation, test them on tracks they have never seen, then race the AI yourself.
+A 3D racing web app where cars teach themselves to drive. Draw a track with your finger, watch a population of 40 drivers learn it generation by generation (12 are shown on track), test them on tracks they have never seen, then race the AI yourself.
 
 **Play:** https://minhdang20203-design.github.io/-/
 
